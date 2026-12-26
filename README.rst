@@ -500,7 +500,6 @@ To parametrize all tests within a test case, create a separate decorator and app
     from unittest_parametrize import parametrize
     from unittest_parametrize import ParametrizedTestCase
 
-
     parametrize_race = parametrize(
         "race",
         [("Human",), ("Halfling",), ("Dwarf",), ("Elf",)],
